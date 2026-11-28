@@ -8,7 +8,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: gcp-2vcpu-spot
 
     steps:
       - uses: actions/checkout@v3
