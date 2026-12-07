@@ -8,7 +8,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: play-2vcpu
 
     steps:
       - uses: actions/checkout@v3
